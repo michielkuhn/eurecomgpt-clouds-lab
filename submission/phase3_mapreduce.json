@@ -1,0 +1,155 @@
+{
+  "execution": "projects/784075097191/locations/us-central1/workflows/mr-wordcount/executions/60a9fd10-02b6-484b-b8b8-0bf3288b85cf",
+  "state": "SUCCEEDED",
+  "job": "mr-20261115-154052",
+  "num_splits": 12,
+  "num_reducers": 4,
+  "chaos": 0.3,
+  "map_tasks": [
+    {
+      "docs": 5,
+      "pairs": 616,
+      "split": 10,
+      "task": "map"
+    },
+    {
+      "docs": 5,
+      "pairs": 714,
+      "split": 5,
+      "task": "map"
+    },
+    {
+      "docs": 5,
+      "pairs": 591,
+      "split": 8,
+      "task": "map"
+    },
+    {
+      "docs": 5,
+      "pairs": 686,
+      "split": 1,
+      "task": "map"
+    },
+    {
+      "docs": 5,
+      "pairs": 634,
+      "split": 4,
+      "task": "map"
+    },
+    {
+      "docs": 5,
+      "pairs": 610,
+      "split": 11,
+      "task": "map"
+    },
+    {
+      "docs": 5,
+      "pairs": 651,
+      "split": 2,
+      "task": "map"
+    },
+    {
+      "docs": 5,
+      "pairs": 590,
+      "split": 6,
+      "task": "map"
+    },
+    {
+      "docs": 5,
+      "pairs": 667,
+      "split": 0,
+      "task": "map"
+    },
+    {
+      "docs": 5,
+      "pairs": 670,
+      "split": 7,
+      "task": "map"
+    },
+    {
+      "docs": 5,
+      "pairs": 581,
+      "split": 3,
+      "task": "map"
+    },
+    {
+      "docs": 5,
+      "pairs": 720,
+      "split": 9,
+      "task": "map"
+    }
+  ],
+  "reduce_tasks": [
+    {
+      "keys_out": 585,
+      "pairs_in": 1662,
+      "partition": 3,
+      "task": "reduce"
+    },
+    {
+      "keys_out": 529,
+      "pairs_in": 1943,
+      "partition": 1,
+      "task": "reduce"
+    },
+    {
+      "keys_out": 579,
+      "pairs_in": 2107,
+      "partition": 0,
+      "task": "reduce"
+    },
+    {
+      "keys_out": 528,
+      "pairs_in": 2018,
+      "partition": 2,
+      "task": "reduce"
+    }
+  ],
+  "cloud_elapsed_s": 48.3,
+  "local_elapsed_s": 0.009,
+  "vocab_size": 2221,
+  "top_terms": [
+    [
+      "your",
+      126
+    ],
+    [
+      "have",
+      102
+    ],
+    [
+      "him",
+      95
+    ],
+    [
+      "my",
+      95
+    ],
+    [
+      "marcius",
+      89
+    ],
+    [
+      "his",
+      86
+    ],
+    [
+      "our",
+      74
+    ],
+    [
+      "menenius",
+      67
+    ],
+    [
+      "all",
+      66
+    ],
+    [
+      "their",
+      66
+    ]
+  ],
+  "wordcount_gcs_url": "https://storage.googleapis.com/eurecomgpt-clouds-2026-eurecomgpt/wordcount.json",
+  "matches_local": true
+}
