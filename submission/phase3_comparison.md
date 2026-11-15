@@ -107,5 +107,5 @@ with `--chaos 0.3`? Did the job still succeed, and was the final answer still id
 local reference? (~50 words)
 
 <!--answer:chaos_observations-->
-In the execution log several map and reduce branches showed failed HTTP calls that Workflows retried after a backoff delay, and in Logs Explorer the mr-worker function had 13 requests that returned 503 with the simulated worker crash. The job still succeeded in 48.3 s against 36.0 s without chaos, and the result was identical to the local reference with 2,221 distinct words and matches_local true.
+In the execution log several map and reduce branches showed failed HTTP calls that Workflows retried after a backoff delay, and in Logs Explorer the mr-worker function had 13 requests that returned 503 with the simulated worker crash, 8 during the map phase and 5 during the reduce phase. The request log also shows the barrier, since the last of the 12 map tasks succeeded at 15:41:08 and the first reduce request only arrived at 15:41:16. The job still succeeded in 48.3 s against 36.0 s without chaos, and the result was identical to the local reference with 2,221 distinct words and matches_local true.
 <!--/answer-->
