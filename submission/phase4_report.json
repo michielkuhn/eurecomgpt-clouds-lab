@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-gv3yu4xqaa-uc.a.run.app",
+  "ui_url": "https://storage.googleapis.com/eurecomgpt-clouds-2026-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-68e3f5",
+    "chat_replies": 3,
+    "instance": "fd6267c0",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " face, thou tangue made thyself brighty mear.\n\nLADY INNE:\nFall of as I wind two ",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "39ec30c9",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
